@@ -1,6 +1,6 @@
 # 🚗 AutoTrack Pro
 
-A clean, offline-first Android app to manage your cars, track expenses, and stay on top of maintenance — no login, no cloud, no ads.
+A clean, offline-first mobile app to manage your cars, track expenses, and stay on top of maintenance — no login, no cloud, no ads.
 
 ---
 
@@ -9,7 +9,7 @@ A clean, offline-first Android app to manage your cars, track expenses, and stay
 👉 **[Download the latest APK from Releases](../../releases/latest)**
 
 1. Go to the **Releases** section
-2. Download the APK file (e.g. `autotrack-pro-v3.1.apk`)
+2. Download the APK file (e.g. `autotrack-pro-v3.2.apk`)
 3. Open the file on your Android phone
 4. If blocked by your phone:
    - Go to **Settings → Security**
@@ -75,6 +75,7 @@ A clean, offline-first Android app to manage your cars, track expenses, and stay
 
 | Version | Changes |
 |---------|---------|
+| **v3.2** | Performance improvements, bug fixes, and enhanced backup reliability |
 | **v3.1** | Backup exports as `.json` (universally openable), import fixed |
 | **v3.0** | Full rewrite — no login required, Arabic/English, welcome screen, backup system, service presets |
 | **v2.0** | Migrated from SQLite to Hive (web + Android support), reminders, health score, manage mode |
